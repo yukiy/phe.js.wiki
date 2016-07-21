@@ -1,7 +1,7 @@
 ## Draw
-|Methods|Description|
-|:------|*----------|
-| [makeOceanColor()](makeOceanColor()) | |  
+| Methods | Description |
+|:--------|:------------|
+| [makeOceanColor()](makeOceanColor()) | blah |  
 
 [drawGraticule()](drawGraticule())  
 [drawBaseMap()](drawBaseMap())  
