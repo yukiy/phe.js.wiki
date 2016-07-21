@@ -1,29 +1,30 @@
-makeOceanColor()
-drawGraticule()
-drawBaseMap()
-drawBorders()
-drawCountry()
-drawText()
+## Draw
+### makeOceanColor()
+### drawGraticule()
+### drawBaseMap()
+### drawBorders()
+### drawCountry()
+### drawText()
 
-rgb()
-rgba()
-hsl()
+## Color
+### rgb()
+### rgba()
+### hsl()
 
-selectById()
-XY2LngLat()
-lngLat2XY()
-invertCoord()
-setCenter()
+## Coordinates
+### XY2LngLat()
+### lngLat2XY()
+### invertCoord()
+### setCenter()
 
+## Data
+### readData()
+### getDataRange()
+### mergeData()
+### json2csv()
+### mapValue()
 
-
-mapValue()
-
-readData()
-
-getDataRange()
-mergeData()
-json2csv()
-
+## DOM
+### selectById()
 
 
