@@ -1,16 +1,17 @@
 ## Draw
 | Methods | Description |
 |:--------|:------------|
-| [makeOceanColor(string:colorcode)](makeOceanColor()) | 海の色を設定する。 |  
-| drawGraticule(object: [drawOptions](#drawOptions))   | 緯度経度線を描く。 | 
-| drawBaseMap(object: [drawOptions](#drawOptions))       | 白地図を描く。 |
-| drawBorders(object: [drawOptions](#drawOptions))       | 国境を描く。 |
-| drawCountry(object: [drawOptions](#drawOptions))      | 指定した国を描く。 |
-| drawText(object: [drawOptions](#drawOptions))           | テキストを描く。 |  
+| [makeOceanColor([colorcode](#colorCode)      | 海の色を設定する。 |  
+| drawGraticule([drawOptions](#drawOptions))   | 緯度経度線を描く。 | 
+| drawBaseMap([drawOptions](#drawOptions))     | 白地図を描く。 |
+| drawBorders([drawOptions](#drawOptions))     | 国境を描く。 |
+| drawCountry([drawOptions](#drawOptions))     | 指定した国を描く。 |
+| drawText([drawOptions](#drawOptions))        | テキストを描く。 |  
   
-| Properties | Description |
-|:---|:---|
-| <a name="drawOptions"></a>drawOptions  | 描画オプション |  
+| Properties | Type | Description |
+|:---|:---|:---|
+| <a name="colorCode"></a>colorCode| String| カラーコード |
+| <a name="drawOptions"></a>drawOptions  | Object | 描画オプション |
 
 ---
 ## Color
