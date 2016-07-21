@@ -1,24 +1,13 @@
 ## Draw
 | Methods | Description |
 |:--------|:------------|
-| [makeOceanColor()](makeOceanColor()) | blah |  
-
-[drawGraticule()](drawGraticule())  
-[drawBaseMap()](drawBaseMap())  
-[drawBorders()](drawBorders())  
-[drawCountry()](drawCountry())  
-[drawText()](drawText())  
+| [makeOceanColor()](makeOceanColor()) | 海の色を設定する。 |  
+| [drawGraticule()](drawGraticule())   | 緯度経度線を描く。 | 
+| [drawBaseMap()](drawBaseMap())       | 白地図を描く。 |
+| [drawBorders()](drawBorders())       | 国境を描く。 |
+| [drawCountry()](drawCountry())       | 指定した国を描く。 |
+| [drawText()](drawText())             | テキストを描く。 |
   
-
-| Left align | Right align | Center align |
-|:-----------|------------:|:------------:|
-| This       |        This |     This     |
-| column     |      column |    column    |
-| will       |        will |     will     |
-| be         |          be |      be      |
-| left       |       right |    center    |
-| aligned    |     aligned |   aligned    |
-
 
 ---
 ## Color
@@ -32,7 +21,7 @@
 ### invertCoord()
 ### setCenter()
 
-## Data
+ ## Data
 ### readData()
 ### getDataRange()
 ### mergeData()
