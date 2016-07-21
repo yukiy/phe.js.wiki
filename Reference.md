@@ -1,7 +1,7 @@
 ## Draw
 | Methods | Description |
 |:--------|:------------|
-| [makeOceanColor([colorcode](#colorCode)      | 海の色を設定する。 |  
+| makeOceanColor([colorcode](#colorCode))      | 海の色を設定する。 |  
 | drawGraticule([drawOptions](#drawOptions))   | 緯度経度線を描く。 | 
 | drawBaseMap([drawOptions](#drawOptions))     | 白地図を描く。 |
 | drawBorders([drawOptions](#drawOptions))     | 国境を描く。 |
