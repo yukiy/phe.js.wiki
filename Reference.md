@@ -1,8 +1,9 @@
-* makeOceanColor()
-* drawGraticule()
-* drawBaseMap()
-* drawBorders()
-* drawCountry()
-* drawText()
+* * makeOceanColor()
+* * drawGraticule()
+* * drawBaseMap()
+* * drawBorders()
+* * drawCountry()
+* * drawText()
 
-* selectById()
+* * selectById()
+* XY2LngLat
