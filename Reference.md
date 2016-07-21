@@ -1,12 +1,12 @@
 ## Draw
 | Methods | Description |
 |:--------|:------------|
-| [makeOceanColor()](makeOceanColor()) | 海の色を設定する。 |  
-| [drawGraticule()](drawGraticule())   | 緯度経度線を描く。 | 
-| [drawBaseMap()](drawBaseMap())       | 白地図を描く。 |
-| [drawBorders()](drawBorders())       | 国境を描く。 |
-| [drawCountry()](drawCountry())       | 指定した国を描く。 |
-| [drawText()](drawText())             | テキストを描く。 |
+| [makeOceanColor(string:colorcode)](makeOceanColor()) | 海の色を設定する。 |  
+| [drawGraticule(object:options)](drawGraticule())   | 緯度経度線を描く。 | 
+| [drawBaseMap(object:options)](drawBaseMap())       | 白地図を描く。 |
+| [drawBorders(object:options)](drawBorders())       | 国境を描く。 |
+| [drawCountry(object:options)](drawCountry())       | 指定した国を描く。 |
+| [drawText(object:options)](drawText())             | テキストを描く。 |
   
 
 ---
