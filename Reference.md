@@ -1,10 +1,10 @@
 ## Draw
-### [makeOceanColor()](makeOceanColor())
-### drawGraticule()
-### drawBaseMap()
-### drawBorders()
-### drawCountry()
-### drawText()
+[makeOceanColor()](makeOceanColor())
+[drawGraticule()](drawGraticule())
+[drawBaseMap()](drawBaseMap())
+[drawBorders()](drawBorders())
+[drawCountry()](drawCountry())
+[drawText()](drawText())
 
 ## Color
 ### rgb()
