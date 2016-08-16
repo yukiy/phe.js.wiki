@@ -1,34 +1,41 @@
+#Reference
+
+---
+
 ## 描画する関数
 | Methods | 引数| リターン | Description | 
 |:---|:---|:---|:---|
+|setCenter()		|lngLat|-|指定した緯度経度を地図の中心に設定する。draw○○()で描画するより先に設定してください。|
 | makeOceanColor()	| [colorCode](#colorCode)|-| 海の色を設定する。 |
-| drawGraticule()	| [drawOptions](#drawOptions)|-| 緯度経度線を描く。 | 
 | drawBaseMap() 		| [drawOptions](#drawOptions)|-| 白地図を描く。 |
 | drawBorders()		| [drawOptions](#drawOptions)|-|  国境を描く。 | 
-| drawCountry()		| countryCode, [drawOptions](#drawOptions)|-| 指定した国を描く。 |
-| drawText()			|text, lngLat, [drawOptions](#drawOptions)|-| テキストを描く。 |  
+| drawCountry()		| countryCode, [drawOptions](###drawOptions)|-| 指定した国を描く。 |
+| drawGraticule()	| [drawOptions](#drawOptions)|-| 緯度経度線を描く。 | 
+| drawLine()			| lngLatArray, [drawOptions](###drawOptions)|-| 引数で渡した緯度経度の配列を順番に線で結ぶ。（線は平面上の直線ではなく、球面上の直線）|  
+| drawText()			|text, lngLat, [drawOptions](#drawOptions)|-| 指定した緯度経度にテキストを描く。 |  
 
 
 ---
 ### drawOptions： 描画の設定
 描画系の関数では、オプションを設定することで、線の太さや塗りつぶしの色などを設定することができます。
-
+   
+	//輪郭は太さ0.5pxの赤の点線、塗りつぶしは緑のベースマップを描く。
 	var drawOptions = {
 		strokeWidth : "0.5px",
 		strokeColor : "#FF0000",
-		strokeDasharray : "20, 10, 5, 5, 5, 10",
-		fillColor : "#AA9988",
-		opacity : "0.8"
+		strokeDasharray : "20, 10",
+		fillColor : "#00FF00"
 	} 
 	drawBasemap(drawOptions);
 
 | Properties | Description | Example | 型 | 
 |:---|:---|:---|:---|:---|
-| strokeWidth			| 線の太さを設定する。|"0.5px"| String|  
 | strokeColor			| 線の色を設定する。|"#777"| String|  
-| strokeDasharray	| 線の点線の間隔を設定する。|"20,10,5,5,5,10" | String| 
+| strokeOpacity		| 線の透明度を設定する。(0が完全に透明、1.0が透明なし)|"0.8"| String|
+| strokeWidth			| 線の太さを設定する。|"0.5px"| String| 
+| strokeDasharray	| 線の点線の間隔を設定する。(何も設定しなければ点線にならない)|"20,10,5,5,5,10" | String| 
 | fillColor			| 塗りつぶしの色を設定する。|"#FFF"| String| 
-| opacity				| 透明度を設定する。(0が完全に透明、1.0が透明なし)|"0.8"| String|
+| fillOpacity			| 塗りつぶしの透明度を設定する。(0が完全に透明、1.0が透明なし)|"0.8"| String|
 
 ---
 ###colorCode：色の指定
@@ -47,14 +54,46 @@
 [](https://developer.mozilla.org/ja/docs/Web/CSS/color_value)
 
 
+---
+###lngLat：緯度経度
+緯度（latitude）経度（longitude）は、配列で指定します。<br/>
+※順番は、「経度（longitude), 緯度（latitude）」になっていることに注意してください。
+
+	/* 東京（お台場）の緯度経度 */
+	var tokyoLngLat = [139.777194, 35.619481]; //経度、緯度の順で指定
+
 
 ---
-## 色を指定する関数
-| Methods | Description |
-|:--------|:------------|
-|rgb()		|Red, Green, Blue で色を指定する。
-|rgba()	|Red, Green, Blue, Alpha で色を指定する。
-|hsl()		|Hue, Saturation, Lightness で色を指定する。
+###lngLatArray：緯度経度の配列
+drawLine()で、線をどこからどこへ引きたいかを指定するときに使用します。<br/>
+「緯度経度の配列」のさらに配列になります。<br/>
+
+	/* 北京、東京、パースの順に線を引く */
+	var beijing = [116.398640, 40.006053];
+	var tokyo = [139.777194, 35.619481];
+	var perth = [115.860457, -31.950527];
+
+	var lngLatArray = [beijing, tokyo, perth];
+
+	drawLine(lngLatArray);
+
+
+---
+## 描画の更新
+一度、上記のdraw○○()で描画したものを後で更新したい場合は、update○○()を使います。<br/>
+プログラム上で、アニメーションやインタラクションを設定したいときに使用します。
+
+| Methods | 引数| リターン | Description | 
+|:---|:---|:---|:---|
+| updateBaseMap() 		| [drawOptions](#drawOptions)|-| 白地図を更新。 |
+| updateBorders()		| [drawOptions](#drawOptions)|-|  国境を更新。 | 
+| updateGraticule()	| [drawOptions](#drawOptions)|-| 緯度経度線を描く。 | 
+| updateCountry()		| countryCode|-| 指定した国を更新。 |
+| updateCountries()		|-|-| 描画した国を全部更新。 |
+| updateLines()			|-|-| 描画した線を全部更新。|
+| updateCenter()			|lngLat|-| 地図の中心を更新。|
+
+
 
 
 ---
@@ -64,19 +103,12 @@
 |XY2LngLat()		|xy|lngLat|ブラウザ上のXY座標を緯度経度に変換する。|
 |lngLat2XY()		|lngLat|xy|緯度経度をブラウザ上のXY座標に変換する。|
 |invertCoord()	|lngLat|lngLat|緯度と経度を入れ替える。|
-|setCenter()		|lngLat|-|指定した緯度経度を地図の中心に設定する。|
 
 ### xy：xy座標
 ブラウザ上の座標です。配列で指定します。
 
 	var xy = [100, 200];
 
-###lngLat：緯度経度
-緯度（latitude）経度（longitude）は、配列で指定します。<br/>
-※順番は、「経度（longitude), 緯度（latitude）」になっていることに注意してください。
-
-	/* 東京（都庁）の緯度経度 */
-	var tokyoLngLat = [139.691706, 35.689487]; //経度、緯度の順で指定
 
 
 ---
@@ -85,10 +117,7 @@
 |:---|:---|:---|:---|
 |readData()		|filename, callback| - | csvファイルからデータを読み込む。|
 |getDataRange()	|data, dataName|{min: minVal, max: maxVal}|データの最小値と最大値を解析する。|
-|mergeData()		||||
 |mapValue()		|val1, min1, max1, min2, max2|val2|ある数字を他のレンジにマッピングする。|
 
-## DOM
-### selectById()
 
 
