@@ -1,4 +1,4 @@
-[https://github.com/yukiy/phe.js/blob/master/example-readData/js/main.js](https://github.com/yukiy/phe.js/blob/master/example-readData/js/main.js)
+[https://raw.githubusercontent.com/yukiy/phe.js/master/example-readData/js/main.js](https://raw.githubusercontent.com/yukiy/phe.js/master/example-readData/js/main.js)
 
 ###PHE.jsについて
 
