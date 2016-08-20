@@ -1,5 +1,3 @@
-[https://raw.githubusercontent.com/yukiy/phe.js/master/example-readData/js/main.js](https://raw.githubusercontent.com/yukiy/phe.js/master/example-readData/js/main.js)
-
 ###PHE.jsについて
 
 [Reference リファレンス (機能一覧)](Reference)
