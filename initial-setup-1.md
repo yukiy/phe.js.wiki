@@ -6,9 +6,9 @@
 ---
 
 **STEP 1 - ローカルサーバーの設定をする**  
-[STEP 2 - PHE.jsをローカルサーバーに入れる](gettingstarted-2.md)  
-[STEP 3 - ブラウザでPHE.jsを開く](gettingstarted-3.md)  
-[STEP 4 - 自分でプログラムを書いてみる](gettingstarted-4.md) 
+[STEP 2 - PHE.jsをローカルサーバーに入れる](initial-setup-2)  
+[STEP 3 - ブラウザでPHE.jsを開く](initial-setup-3)  
+[STEP 4 - 自分でプログラムを書いてみる](initial-setup-4) 
 
  ---
 
@@ -60,4 +60,4 @@ XAMPPをインストールしたら、XAMPPからローカルサーバーを起�
  
 ---
 
-[「STEP 2 - PHE.jsをローカルサーバーに入れる」へ](gettingstarted-2.md) 
+[「STEP 2 - PHE.jsをローカルサーバーに入れる」へ](initial-setup-2) 

@@ -1,8 +1,8 @@
 ###PHE.jsについて
 
-[最初のはじめかた](gettingstarted-1.md)
+[最初のはじめかた](initial-setup-1)
 
-[Tutorial チュートリアル](howtouse)
+[Tutorial チュートリアル](tutorial)
 
 [Reference リファレンス (機能一覧)](Reference)
 

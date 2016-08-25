@@ -1,9 +1,9 @@
 ##最初のはじめかた
 
-[STEP 1 - ローカルサーバーの設定をする](gettingstarted-1.md)    
+[STEP 1 - ローカルサーバーの設定をする](initial-setup-1)    
 **STEP 2 - PHE.jsをローカルサーバーに入れる**  
-[STEP 3 - ブラウザでPHE.jsを開く](gettingstarted-3.md)  
-[STEP 4 - 自分でプログラムを書いてみる](gettingstarted-4.md) 
+[STEP 3 - ブラウザでPHE.jsを開く](initial-setup-3)  
+[STEP 4 - 自分でプログラムを書いてみる](initial-setup-4)  
  
  ---
 
@@ -51,4 +51,4 @@ PHE.jsが今回のメインです。ここからダウンロードできます�
 
 ---
 
-[「STEP 3 - ブラウザでPHE.jsを開く」へ](gettingstarted-3.md)
+[「STEP 3 - ブラウザでPHE.jsを開く」へ](initial-setup-3)
