@@ -16,19 +16,7 @@ myapp > js > main.jsにプログラムを書き込んでいきます。
 	function pictureHappinessOnEarth(){
 	
 	}	
-	
-	
-	//----interaction--------------
-
-	function mouseClick(position){
-	}
-	
-	function mouseDown(position){
-	}
-	
-	function mouseMove(position){
-	}
-	
+		
 	
 
 これから、pictureHappinessOnEarth(){ }に、プログラムを書き込んでいきます。
@@ -39,6 +27,7 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
  
 ---
 
+###白地図を描く
 まずは、drawBaseMap()で白地図を描いてみます。
 
 	function pictureHappinessOnEarth(){
@@ -52,6 +41,8 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
  <div style="page-break-before:always"></div>
 
 ---
+
+###海と陸に色を設定する
 
 次に、makeOceanColor()で海の色を青に設定し、マップの描画オプションを設定することで、塗りつぶしの色(fillColor)を緑にしてみます。
 
@@ -70,6 +61,8 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
  <div style="page-break-before:always"></div>
  
 ---
+
+###国境を描く
 
 追加で、drawBorders()で国境を、drawGraticule()で緯度経度線を描いてみましょう。
 
@@ -92,6 +85,8 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
  <div style="page-break-before:always"></div>
  
 ---
+
+###国境線の見た目を設定する
 
 線が少し見づらいので、optionで見やすくします。
 
@@ -125,8 +120,9 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
  
 ---
 
+###国別に色をつける
 国別に色をつけてみます。国の指定には、ISO3166-1で定められている番号を使います。
-日本は392、南極は10です。
+日本は392、南極は10です。[国番号はこちらを参考](https://ja.wikipedia.org/wiki/ISO_3166-1)
 
 	function pictureHappinessOnEarth(){
 	
@@ -158,7 +154,7 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
 	}
 ![baseMap](./img/5.png)
 
-国番号は、_dataフォルダの中に入っているcountries.csvや、wikipediaから直接探してもよいですが、以下の
+国番号は、_dataフォルダの中に入っているcountries.csvや、[Wikipedia](https://ja.wikipedia.org/wiki/ISO_3166-1)などから直接探してもよいですが、以下の
 
 	countryList.getDataFromName(国名).ISO31661_numeric
 
@@ -172,7 +168,8 @@ mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいと
  
 ---
 
-readData()を使用することで、データの内容に応じて、国の色を塗り分けることができます。  
+###データを読み込んで可視化する（中級）
+readData()を使用することで、csvデータを読み込むことができます。そして、その値に応じて、国の色を塗り分けることができます。  
 ※ forループ、if~else、try~catchなど、Javascriptのテクニックが必要になってきます。
 
 例えば以下では、国コード("Country Code")と、2011年のエネルギー消費量("2011")が書かれたデータを読み込んで、値に応じて、色の色相を変化させてます。
@@ -214,12 +211,14 @@ readData()を使用することで、データの内容に応じて、国の色�
 
 ![baseMap](./img/6.png)
 
+元のデータはこんなかんじです↓
 ![](./img/datatable.png)
 
  <div style="page-break-before:always"></div>
  
 ---
 
+###地図上に線を引く
 drawLineを使うと、線を引くことができます。
 
 	function pictureHappinessOnEarth(){
@@ -275,6 +274,8 @@ drawLineを使うと、線を引くことができます。
  
 ---
 
+###地図の中心を設定する
+
 setCenter(緯度経度)を使うと、地図の中心地を変えることができます。このとき、地図は正距円筒法図法に従って形を変えます。  
 ※ setCenter()はdrawする前に呼んでください。
 
@@ -312,6 +313,34 @@ setCenter(緯度経度)を使うと、地図の中心地を変えることがで
  <div style="page-break-before:always"></div>
 
 --- 
+
+##インタラクション(中級)
+pictureHappinessOnEarth()の"外"に以下のコードを書くことで、マウスのクリックや動きに反応したプログラムが書けるようになります。
+
+	function pictureHappinessOnEarth(){
+		makeOceanColor("blue");
+		drawBaseMap();
+		drawBorders();
+		drawGraticule();
+	}
+
+	function mouseClick(position){
+		console.log(position);
+		updateCenter([position.lng, position.lat]);
+	}
+
+	function mouseDown(position){
+		console.log(position);
+	}
+
+	function mouseMove(position){
+		console.log(position);
+	}
+
+
+
+--- 
+
 
 ##画像の書き出し
 画面左下のボタンを押すことで、描いた地図を書き出すことができます。
