@@ -4,13 +4,13 @@ d3.jsという世界中で使われているライブラリをベースにして
 
 ファイル構成は以下のようになっています。
 ![](./img/directories.png)
-"myapp"というフォルダが地図を一つ作るにあたっての１セットです。  
-別の地図を作りたくなったら、"myapp2"などとして、フォルダごとコピーしてください。  
-※"myapp"というフォルダ名は自由に変えてよいです。
+"phe.js"フォルダの下にある各フォルダが、地図を一つ作るにあたっての１セットです。  
+別の地図を作りたくなったら、フォルダごとコピーして増やしていきます。  
+※画像では、"myapp"というフォルダ名になっていますが、フォルダ名は自由です。
 
 
 ##チュートリアル
-myapp > js > main.jsにプログラムを書き込んでいきます。  
+コピーしたフォルダ > js > main.jsにプログラムを書き込んでいきます。  
 最初にファイルはこのようになっています。
 
 	function pictureHappinessOnEarth(){
@@ -21,7 +21,7 @@ myapp > js > main.jsにプログラムを書き込んでいきます。
 
 これから、pictureHappinessOnEarth(){ }に、プログラムを書き込んでいきます。
 
-mouseClick, mouseDown, mouseMoveは、インタラクションを作りたいときに使用します。（中級者向け）
+下の方にあるmouseClick, mouseDown, mouseMoveは、インタラクションを作りたいときに使用します。（中級者向け）
 
  <div style="page-break-before:always"></div>
  
